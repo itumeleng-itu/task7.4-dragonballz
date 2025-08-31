@@ -1,0 +1,148 @@
+
+body {
+    background: url('./image/wallp.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+.container {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.character-card {
+  background: #e7e4e4;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  width: auto;
+  margin: 1rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.character-card:hover {
+  transform: translateX(-6px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+}
+.card-header {
+  background: #eb9f2d;
+  padding: 1rem;
+  text-align: center;
+}
+.card-header img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #eaeaea;
+  margin-bottom: 0.5rem;
+}
+.card-header h3 {
+  margin: 0.5rem 0 0 0;
+  font-size: 1.3rem;
+  color: #333;
+}
+.card-body {
+  padding: 1rem;
+  flex: 1;
+}
+.card-body p {
+  margin: 0.3rem 0;
+  color: #555;
+}
+
+.detail-card {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+}
+.detail-header {
+  text-align: center;
+  
+}
+.detail-header img {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #eaeaea;
+  margin-bottom: 1rem;
+}
+/* Dragon Ball themed search bar */
+#character-id-input {
+  padding: 0.7rem 1rem;
+  font-size: 1.1rem;
+  width: 60%;
+  margin-bottom: 1rem;
+  border: 2px solid #ff9800;
+  border-radius: 20px 0 0 20px;
+  outline: none;
+  background: #fffbe6;
+  color: #222;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  box-shadow: 0 2px 8px rgba(255,152,0,0.08);
+  transition: border 0.2s;
+}
+
+#fetch-character-btn {
+  font-size: 1.1rem;
+  background:  #ff9800;
+  color: #fff;
+  border: none;
+  border-radius: 0 20px 20px 0;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(25,118,210,0.08);
+  margin-left: -5px;
+}
+#fetch-character-btn:hover {
+  background: linear-gradient(90deg, #ffa726 60%, #1565c0 100%);
+  transform: scale(1.05);
+}
+.detail-header h2 {
+  font-family: 'Comic Sans MS', 'Comic Sans', cursive, Arial, sans-serif;
+  color: #ff9800;
+  font-size: 2rem;
+  text-shadow: 2px 2px 0 #1976d2, 0 2px 8px #fffbe6;
+}
+.detail-body {
+  margin-top: 1.5rem;
+}
+.detail-body p {
+  margin: 0.5rem 0;
+  color: #444;
+}
+.description {
+  margin-top: 1rem;
+  font-style: italic;
+  color: #666;
+}
+
+@media (max-width: 1200px) {
+  .container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  body {
+    background: url('./image/broly.jpg') no-repeat center center fixed;
+    background-size: cover;
+  }
+}
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+  body {
+    background: url('./image/black.jpg') no-repeat center center fixed;
+    background-size: cover;
+  }
+}
